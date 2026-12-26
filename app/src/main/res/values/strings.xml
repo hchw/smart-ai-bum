@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">知图相册</string>
+    <string name="channel_index_name">离线索引进度</string>
+    <string name="channel_index_desc">在手机本地分析照片文字、画面和人物，显示索引进度</string>
+</resources>

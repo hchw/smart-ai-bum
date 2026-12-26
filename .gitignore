@@ -1,0 +1,21 @@
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Local QA and diagnostics (never commit private photo-library artifacts)
+qa/
+*.log
+*.db
+*.db-wal
+*.db-shm
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.xml
+!app/src/main/AndroidManifest.xml
+!app/src/main/res/**/*.xml
